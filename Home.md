@@ -1,6 +1,6 @@
 Welcome to the Anteform wiki!
 
-There's not too much here yet; you will be able to find a lot more information in the Anteform manual once it has been written.
+There's not too much here yet; you will be able to find a lot more information as well as general tips for how to survive in Anteform Valley in the Anteform manual.
 
 Following is a quick reference to the keyboard commands (this will also be in the manual mentioned above). The cursor keys are used for movement.
 
